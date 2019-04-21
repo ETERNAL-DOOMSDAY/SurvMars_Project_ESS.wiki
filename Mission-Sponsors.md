@@ -10,7 +10,8 @@ Funding: 30000M
 Initial Applicants: 200
 Rocket: 4
 Rare Metals: 25M
--Effect
+
+Effects:
 Colonists never get Earthsick
 Food supply from Passenger Rockets increased (x10)
 Rockets synthesize Fuel
