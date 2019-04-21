@@ -5,7 +5,6 @@ Also some balance tweaks implemented
 Overpowered sponsors which are recommended for new players.
 No drawback
 ## International Mars Mission(aka IMM)
-
 Research per sol: 300
 Funding: 30000M
 Initial Applicants: 200
